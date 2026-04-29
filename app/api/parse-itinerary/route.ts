@@ -365,7 +365,7 @@ function deepRuleParser(text: string, sourceUrl = ""): any {
     source_url: sourceUrl,
     source_contact: "",
     days, nights, region,
-    tags: [...new Set(builtDests.flatMap((d: any) => d?.tags || []))].slice(0, 6),
+    tags: Array.from(new Set(builtDests.flatMap((d: any) => d?.tags || []))).slice(0, 6),
     route: builtDests.map((d: any) => d?.id).filter(Boolean),
     highlights: highlights.length ? highlights : [`${days}-day safari through ${region}`],
     price_usd_per_person: price ? { two_pax: price, note: `From $${price}pp — verify current pricing with operator` } : { note: "Quote on request — visit operator website for current pricing" },
