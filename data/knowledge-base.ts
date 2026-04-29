@@ -225,7 +225,7 @@ export const DESTINATIONS: Record<string, Destination> = {
       { name:"Embalakai Serengeti Camp", type:"tented_camp", tier:"mid", url:"https://embalakaicamps.com", notes:"Used in Tanzania Essential & Ultimate Tanzania packages." },
       { name:"Serengeti Katikati Camp", type:"tented_camp", tier:"budget", url:"https://twctanzania.com", notes:"Good budget option — great access." },
       { name:"Four Seasons Safari Lodge Serengeti", type:"lodge", tier:"luxury", url:"https://www.fourseasons.com/serengeti", notes:"Infinity pool. Outstanding. Central Serengeti." },
-      { name:"Singita Grumeti", type:"lodge", tier:"luxury", url:"https://singita.com", notes:"Ultra-luxury. 350,000-acre private reserve.", notes:"Premier luxury. Private concession." },
+      { name:"Singita Grumeti", type:"lodge", tier:"luxury", url:"https://singita.com", notes:"Ultra-luxury. 350,000-acre private reserve. Premier luxury. Private concession." },
     ],
     activities:[
       { name:"Central Serengeti full day game drive (Seronera)", type:["wildlife","nature","photography","migration"], duration:9, cost_usd:130, rating:4.9, notes:"Seronera River — leopards in sausage trees, lions resting, cheetahs hunting. Wildebeest, zebra, gazelle always present. Hippos in river pools. Best year-round Serengeti experience.", emoji:"🦁" },
