@@ -114,7 +114,7 @@ function matchPackages(input: UserInput): Package[] {
 function buildNotes(input: UserInput, budgetStatus: string, days: ItineraryDay[]): string[] {
   const { interests, regions } = input;
   const notes: string[] = [];
-  const countryList = [...new Set(days.map(d => d.country))];
+  const countryList = Array.from(new Set(days.map(d => d.country)));
 
   if (interests.includes("gorillas")) {
     if (regions.includes("uganda")) notes.push("Uganda gorilla permits cost $800pp and must be booked 3–6 months in advance through the Uganda Wildlife Authority (UWA). Jun–Sep dry season is peak — book further ahead. Porter hire ($15) is highly recommended for the physical trek.");
@@ -251,8 +251,8 @@ export function generateItinerary(input: UserInput): ItineraryResult {
   const accomEst = (days - 1) * 100;
   const estTotal = totalCost + accomEst;
   const budgetStatus = estTotal <= budget_usd ? "on_budget" : "over_budget";
-  const visited = [...new Set(itinerary.map(d => d.destination.label))];
-  const countries = [...new Set(itinerary.map(d => d.country))];
+  const visited = Array.from(new Set(itinerary.map(d => d.destination.label)));
+  const countries = Array.from(new Set(itinerary.map(d => d.country)));
   const regionLabel = regions.map(r => REGION_META[r]?.label).join(" · ");
 
   return {
