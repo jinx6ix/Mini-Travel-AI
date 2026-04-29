@@ -162,7 +162,7 @@ async function tryBingSearch(query: string): Promise<string | null> {
     const html = await res.text();
     // Extract <p> and <li> text from results
     const snippets: string[] = [];
-    const pMatches = html.match(/<p[^>]*>(.*?)<\/p>/gs) || [];
+    const pMatches = html.match(/<p[^>]*>([\s\S]*?)<\/p>/g) || [];
     pMatches.slice(0, 30).forEach(p => {
       const t = htmlToText(p).trim();
       if (t.length > 40) snippets.push(t);
